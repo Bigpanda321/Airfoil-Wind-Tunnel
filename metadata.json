@@ -1,0 +1,6 @@
+{
+  "name": "AeroLab NACA Wind Tunnel",
+  "description": "Interactive 2D NACA airfoil wind tunnel simulator with adjustable position, angle of attack, windspeed, and real-time vortex panel airflow visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
